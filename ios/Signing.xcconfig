@@ -1,0 +1,2 @@
+// Optional, local Apple signing settings. Each developer uses their own Team.
+#include? "Signing.local.xcconfig"
